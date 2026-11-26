@@ -1018,11 +1018,12 @@ class OrderWorkflowService {
         'status': normalizedStatus,
         // Sent as empty strings when location is not applicable so the
         // backend receives a consistent query shape.
-        // 'driverLatitude': latitude?.toString() ?? '',
-        // 'driverLongitude': longitude?.toString() ?? '',
+        'driverLatitude': latitude?.toString() ?? '',
+        'driverLongitude': longitude?.toString() ?? '',
+        // chnages the location
 
-        'driverLatitude': "16.3080",
-        'driverLongitude': "80.4490",
+        // 'driverLatitude': "16.3080",
+        // 'driverLongitude': "80.4490",
       };
 
       if (reason != null && reason.trim().isNotEmpty) {
