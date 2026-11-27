@@ -42,8 +42,8 @@ class Constant {
   static String minimumAmountToWithdrawal = '0.0';
   static bool isDriverVerification = false;
   static ZoneModel? selectedZone;
-  // Static API key for testing - from settings API: AIzaSyCKCRzqaR1-uzbnEmB-JqVkbUKNGOJHv34
-  static String mapAPIKey = "AIzaSyCKCRzqaR1-uzbnEmB-JqVkbUKNGOJHv34";
+
+  static String mapAPIKey = "dsld";
   static String placeHolderImage = "";
   static String senderId = '';
   static String jsonNotificationFileURL = '';
